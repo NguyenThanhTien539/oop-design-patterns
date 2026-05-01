@@ -14,7 +14,7 @@ public class PhoneNotifier extends Observer {
   public void notify(Object arg) {
     if (this.subject instanceof VideoData videoData) {
       System.out.printf(
-          "Notify all subscribers via PHONE with new data" +
+          "Notify all subscribers via SMS with new data" +
               "\n\tName: %s" +
               "\n\tDescription: %s" +
               "\n\tFile name: %s%n",
